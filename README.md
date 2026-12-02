@@ -23,6 +23,16 @@ Le modèle évalue la **clarté** et l’**adéquation** séparément et répond
 | Automatisation de factures, 1 500 €, délai inconnu | Claire, forte adéquation | 70 · WARM |
 | Jeu vidéo, 4 000 €, 7 jours | Claire, hors périmètre | 80 · COLD |
 
+## Démo
+
+[Vidéo de démonstration (27 s, MP4)](docs/demo/portfolio-demo.mp4) · [Exemple de réponse HTTP réelle (JSON)](docs/demo/exemple-http.json)
+
+![Canevas n8n : webhook, qualification Gemma, routage et notifications](docs/demo/n8n-workflow.png)
+
+![Résultats de l’exécution : dix-sept tests HTTP réussis](docs/demo/webhook-tests.png)
+
+Captures issues d’une instance n8n isolée. L’appel au webhook et les codes HTTP sont réels ; les prospects sont fictifs et le CRM, Gmail et les réponses IA sont simulés dans cette démo. Les trois classifications Gemma ont été vérifiées séparément sur le modèle local.
+
 ## Installer
 
 1. Importe [le workflow](workflows/ai-lead-qualification.json) dans n8n 2.x. Les tests utilisent n8n 2.49.9.

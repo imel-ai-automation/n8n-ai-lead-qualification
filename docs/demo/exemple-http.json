@@ -1,0 +1,20 @@
+{
+  "http": 201,
+  "request": {
+    "name": "Camille Démo",
+    "email": "camille@example.com",
+    "company": "Example Services",
+    "budget": 5000,
+    "request": "Synchronize customer records between two CRM systems every hour.",
+    "deadline_days": 14
+  },
+  "response": {
+    "success": true,
+    "score": 100,
+    "category": "HOT",
+    "priority": "HIGH",
+    "recommended_action": "Contact within 24 hours",
+    "follow_up_hours": 24,
+    "notification_status": "sent"
+  }
+}
