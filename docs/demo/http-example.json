@@ -1,7 +1,7 @@
 {
   "http": 201,
   "request": {
-    "name": "Camille Démo",
+    "name": "Camille Demo",
     "email": "camille@example.com",
     "company": "Example Services",
     "budget": 5000,

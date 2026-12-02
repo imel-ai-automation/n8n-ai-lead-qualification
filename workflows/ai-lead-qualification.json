@@ -306,9 +306,9 @@
       ],
       "parameters": {
         "sendTo": "sales@example.invalid",
-        "subject": "={{ '[' + $json.category + '] Prospect à examiner · score ' + $json.score + '/100' }}",
+        "subject": "={{ '[' + $json.category + '] New lead to review · score ' + $json.score + '/100' }}",
         "emailType": "text",
-        "message": "=Un prospect qualifié est disponible dans le CRM.\n\nScore : {{ $json.score }}/100\nCatégorie : {{ $json.category }}\nPriorité : {{ $json.priority }}\nAction : {{ $json.recommended_action }}\n\nOuvrez l’onglet Leads pour consulter la fiche.",
+        "message": "=A qualified lead is ready in the CRM.\n\nScore: {{ $json.score }}/100\nCategory: {{ $json.category }}\nPriority: {{ $json.priority }}\nRecommended action: {{ $json.recommended_action }}\n\nOpen the Leads tab to review the record.",
         "options": {
           "appendAttribution": false
         }

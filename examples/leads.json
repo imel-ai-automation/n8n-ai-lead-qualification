@@ -1,6 +1,6 @@
 [
   {
-    "name": "Camille Démo",
+    "name": "Camille Demo",
     "email": "camille@example.com",
     "company": "Example Services",
     "budget": 5000,
@@ -8,7 +8,7 @@
     "deadline_days": 14
   },
   {
-    "name": "Morgan Démo",
+    "name": "Morgan Demo",
     "email": "morgan@example.com",
     "company": "Example Finance",
     "budget": 1500,
@@ -16,7 +16,7 @@
     "deadline_days": null
   },
   {
-    "name": "Alex Démo",
+    "name": "Alex Demo",
     "email": "alex@example.com",
     "company": "Example Studio",
     "budget": 4000,
