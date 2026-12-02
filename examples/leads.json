@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Camille Démo",
+    "email": "camille@example.com",
+    "company": "Example Services",
+    "budget": 5000,
+    "request": "Synchronize customer records between two CRM systems every hour.",
+    "deadline_days": 14
+  },
+  {
+    "name": "Morgan Démo",
+    "email": "morgan@example.com",
+    "company": "Example Finance",
+    "budget": 1500,
+    "request": "Automate invoice processing.",
+    "deadline_days": null
+  },
+  {
+    "name": "Alex Démo",
+    "email": "alex@example.com",
+    "company": "Example Studio",
+    "budget": 4000,
+    "request": "Develop a racing video game.",
+    "deadline_days": 7
+  }
+]
